@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Phoenix Zero
+Comment=Faithful 1980 Arcade Phoenix for Cardputer Zero
+Exec=/usr/bin/phoenix-zero
+Icon=share/images/phoenix-zero.png
+Terminal=false
+Categories=Game;ArcadeGame;

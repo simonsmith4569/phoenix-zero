@@ -38,7 +38,7 @@ All common handheld layouts are active simultaneously—no `Fn` needed during ga
 Open the **CLI** app from your Cardputer Zero HOME screen and run:
 
 ```bash
-wget -O /tmp/phoenix-zero_1.0.0_arm64.deb https://github.com/simonsmith4569/phoenix-zero/releases/latest/download/phoenix-zero_1.0.0_arm64.deb
+wget -O /tmp/phoenix-zero_1.0.0_arm64.deb https://github.com/simonsmith4569/phoenix-zero/raw/main/releases/phoenix-zero_1.0.0_arm64.deb
 sudo apt install --no-install-recommends /tmp/phoenix-zero_1.0.0_arm64.deb && systemctl --user restart APPLaunch.service
 ```
 
